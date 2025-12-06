@@ -1,0 +1,31 @@
+{
+  "name": "kenya-book-hub",
+  "version": "1.0.0",
+  "description": "Digital library platform for Kenyan literature with Supabase backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "setup": "npm install && mkdir -p uploads",
+    "deploy": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "multer": "^1.4.5-lts.2",
+    "cors": "^2.8.5",
+    "body-parser": "^1.20.2",
+    "@supabase/supabase-js": "^2.39.3",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": [
+    "digital-library",
+    "kenyan-literature",
+    "supabase",
+    "books"
+  ],
+  "author": "Kenya Book Hub",
+  "license": "MIT"
+}
